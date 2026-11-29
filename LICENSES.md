@@ -1,11 +1,13 @@
-# Licensing and attribution
+# License
 
-This repository is a collection of separately packaged skills. No repository-wide license is granted by this file.
+The AI Agent Workforce repository is licensed under the MIT License.
 
-| Package | License included in supplied archive | Repository handling |
-|---|---|---|
-| `skills/advanced-ai-courtroom-tribunal-skill/` | MIT License | The original `LICENSE` file is retained in that package. |
-| `skills/maca-overseer/` | No license file supplied | No license has been added. Obtain and document the rights holder's licensing decision before inviting reuse or redistribution. |
-| `skills/maca-mcf-overseer/` | No license file supplied | No license has been added. Obtain and document the rights holder's licensing decision before inviting reuse or redistribution. |
+Copyright (c) 2026 Cyber Nomad.
 
-A missing license does not mean a package is public domain or automatically available for unrestricted reuse. Do not apply the Courtroom package's MIT license to the MACA packages by implication. If you are the rights holder and want a single license across the repository, confirm that you have the authority to license all included material, then add the chosen license and update this document.
+This license applies to the three skill packages and supporting
+documentation in this repository.
+
+See the root [LICENSE](LICENSE) file for the complete license terms.
+
+You are welcome to use, modify, distribute and build upon this
+project in accordance with the MIT License.
