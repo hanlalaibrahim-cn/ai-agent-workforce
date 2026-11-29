@@ -1,0 +1,19 @@
+flowchart TD
+    A["Mission received"] --> B["Repository and runtime audit"]
+    B --> C["Captain defines scope and acceptance criteria"]
+    C --> D["Manager decomposes mission"]
+    D --> E["Resource Allocator selects execution mode"]
+    E --> F["Department leaders form teams autonomously"]
+    F --> G["Recursive delegation"]
+    G --> H["Parallel execution where independent"]
+    H --> I["Team integration and verification"]
+    I --> J{"Acceptance criteria met?"}
+    J -->|No| K["Reassign, debug, or add targeted specialists"]
+    K --> G
+    J -->|Yes| L["Captain receives evidence-backed completion report"]
+    OBS["OVERSEER"] -. "Observes available events throughout" .-> LOG["Append-oriented Markdown history"]
+    B -.-> OBS
+    F -.-> OBS
+    H -.-> OBS
+    I -.-> OBS
+    L -.-> OBS

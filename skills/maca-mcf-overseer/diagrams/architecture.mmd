@@ -1,0 +1,36 @@
+flowchart TB
+    CAP["CAPTAIN<br/>Mission authority"]
+    subgraph MACA["MACA — Execution Organization"]
+      MGR["Manager / Orchestrator"]
+      RA["Resource Allocator"]
+      DL["Autonomous Department Leaders"]
+      ST["Recursive Sub-team Leaders"]
+      AG["Specialist Agents"]
+      INT["Integration Lead"]
+      MGR --> RA --> DL --> ST --> AG
+      AG --> INT
+      DL --> INT
+    end
+    subgraph MCF["MCF — Independent Governance"]
+      T3["Tier 3 Specialists"]
+      PRO["Tier 2 Prosecution"]
+      DEF["Tier 2 Defense"]
+      JUDGE["Tier 1 Supreme Judge"]
+      JURY["Independent Jury"]
+      T3 --> PRO
+      T3 --> DEF
+      PRO --> JUDGE
+      DEF --> JUDGE
+      JURY --> JUDGE
+    end
+    OBS["OVERSEER<br/>Passive observer and event recorder"]
+    OUT["Validated delivery / mission report"]
+    CAP --> MGR
+    INT --> MCF
+    MCF -->|verdict / remediation findings| MGR
+    INT --> OUT
+    MCF --> OUT
+    MACA -. observable events .-> OBS
+    MCF -. observable events .-> OBS
+    CAP -. mission and milestone events .-> OBS
+    OBS --> LOG[".maca/overseer/*.md"]

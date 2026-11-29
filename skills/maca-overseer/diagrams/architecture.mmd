@@ -1,0 +1,25 @@
+flowchart TB
+    USER["User / Project Owner"] --> CAP["Captain"]
+    subgraph MACA["MACA — Execution Organization"]
+      MGR["Manager / Orchestrator"] --> RA["Resource Allocator"]
+      RA --> RL["Research Leader"]
+      RA --> AL["Architecture Leader"]
+      RA --> DL["Development Leader"]
+      RA --> DBL["Debugging Leader"]
+      RA --> QL["QA Leader"]
+      RA --> SL["Security Leader"]
+      RA --> DOCL["Documentation Leader"]
+      RA --> IL["Integration Leader"]
+      DL --> TL["Autonomous Team Leader"]
+      TL --> STL["Recursive Sub-team Leader"]
+      TL --> A1["Specialist Agent"]
+      STL --> A2["Specialist Agent"]
+      STL --> A3["Specialist Agent"]
+    end
+    CAP --> MGR
+    OBS["OVERSEER — Passive Independent Observer"]
+    MACA -. "Observable events" .-> OBS
+    CAP -. "Mission events" .-> OBS
+    OBS --> LOG[".maca/overseer Markdown records"]
+    IL --> OUT["Integrated and Verified Delivery"]
+    OUT --> USER

@@ -1,0 +1,28 @@
+flowchart TD
+    A["Mission received"] --> B["Repository and runtime capability audit"]
+    B --> C["Captain defines scope and acceptance criteria"]
+    C --> D["Manager decomposes mission and dependencies"]
+    D --> E["Resource Allocator chooses smallest effective workforce"]
+    E --> F["Department leaders autonomously form teams"]
+    F --> G["Recursive delegation and parallel execution"]
+    G --> H["Team leaders integrate and submit evidence"]
+    H --> I["Continuous MCF review"]
+    I --> J{"Milestone reached?"}
+    J -->|No| G
+    J -->|Yes| K["Formal courtroom hearing"]
+    K --> L{"Supreme Judge verdict"}
+    L -->|Approved / conditional| M["Integration and QA validation"]
+    L -->|Remanded| N["Create corrective tasks"]
+    L -->|Rejected / hold| O["Escalate, revise scope, or stop"]
+    N --> G
+    M --> P{"Acceptance criteria met?"}
+    P -->|No| G
+    P -->|Yes| Q["Captain receives completion report"]
+    R["OVERSEER observes all available events"] -.-> S["Append-only Markdown event history"]
+    B -.-> R
+    F -.-> R
+    G -.-> R
+    H -.-> R
+    K -.-> R
+    M -.-> R
+    Q -.-> R
