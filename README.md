@@ -1,78 +1,91 @@
 # AI Agent Workforce
 
-A collection of reusable AI-agent skills for evaluating ideas, coordinating complex engineering work, and maintaining evidence-based project records.
+A collection of reusable AI-agent skills for evaluating ideas, managing development work, and reviewing project decisions.
 
-This repository brings together three related but independently usable skill packages:
+## Skills
 
-| Skill | Version | Primary purpose |
-|---|---:|---|
-| [Advanced AI Courtroom Tribunal](skills/advanced-ai-courtroom-tribunal-skill/README.md) | Original package | Challenge ideas and project plans through adversarial review, specialist perspectives, competitive research, jury assessment, and a recorded judgment. |
-| [MACA + OVERSEER](skills/maca-overseer/README.md) | 1.0.0 | Coordinate hierarchical engineering work and passively record observable events. This edition intentionally excludes MCF. |
-| [MACA + MCF + OVERSEER](skills/maca-mcf-overseer/README.md) | 1.1.0 | Combine hierarchical execution, independent review/adjudication, and passive operational recording. |
+| Skill | Purpose |
+|---|---|
+| **Advanced AI Courtroom Tribunal** | Evaluates ideas and project plans through specialist reviews, arguments, research, and a final verdict. |
+| **MACA + OVERSEER 1.0** | Organizes development work using a hierarchical team and records project activity. It does not include MCF. |
+| **MACA + MCF + OVERSEER 1.1** | Combines hierarchical development, independent review, decision-making, and activity recording. |
 
-## Why three skills?
+## Installation
 
-They serve different stages and levels of work:
+1. Clone or download this repository.
+2. Choose the skill you want to use from the `skills/` folder.
+3. Copy its complete folder into your AI coding agent's supported skills directory.
+4. Make sure `SKILL.md` remains inside the skill folder.
+5. Restart or refresh your agent if required, then check that the skill is available.
 
-- **Evaluate:** use the Courtroom Tribunal to challenge an idea or proposed project before committing to it.
-- **Execute and record:** use MACA + OVERSEER when hierarchical task delegation and operational records are useful, without the MCF review layer.
-- **Execute, govern, and record:** use MACA + MCF + OVERSEER for substantial work that benefits from independent challenge and milestone review.
+For **Codex**, project-level skills can be placed in your project's `.agents/skills/` directory:
 
-The packages are not interchangeable. In particular, MACA + OVERSEER 1.0 is deliberately the MCF-free edition; the 1.1 package integrates MCF.
+```text
+YourProject/
+└── .agents/
+    └── skills/
+        └── maca-overseer/
+            └── SKILL.md
+```
+
+For other AI agents, use the skill or custom-instructions location supported by that platform. The exact installation method may differ.
+
+## How to invoke
+
+After installing a skill, ask your AI agent to use it by name.
+
+**Courtroom Tribunal**
+
+```text
+Invoke Advanced AI Courtroom Tribunal.
+Evaluate my project idea, identify its strengths and weaknesses,
+review similar projects, and provide a reasoned verdict.
+
+My idea: [Describe your idea]
+```
+
+**MACA + OVERSEER 1.0**
+
+```text
+Invoke MACA + OVERSEER.
+Organize the development work, assign suitable tasks to available agents,
+coordinate implementation and testing, and maintain the project activity records.
+
+My task: [Describe what you want to build or fix]
+```
+
+**MACA + MCF + OVERSEER 1.1**
+
+```text
+Invoke MACA + MCF + OVERSEER.
+Coordinate the development work, use independent reviews at important stages,
+record decisions and project activity, and verify the completed work.
+
+My task: [Describe your project or task]
+```
+
+## Important
+
+Agent capabilities depend on the AI platform being used. These skills do not guarantee that the platform supports separate agents, parallel work, recursive delegation, or automatic activity logging. The agent should explain any limitations instead of claiming unsupported actions were performed.
 
 ## Repository structure
 
 ```text
 .
 ├── README.md
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── LICENSES.md
-├── SECURITY.md
 ├── docs/
-│   ├── ARCHITECTURE.md
-│   ├── COMPARISON.md
-│   └── WORKFLOW.md
 └── skills/
     ├── advanced-ai-courtroom-tribunal-skill/
     ├── maca-overseer/
     └── maca-mcf-overseer/
 ```
 
-Each skill folder retains its own `SKILL.md`, documentation, diagrams, templates, examples, and other supplied files. Start with the README inside the skill you want to use.
-
-## Quick start
-
-1. Open the folder for the skill you want.
-2. Read its `README.md`, `SKILL.md`, and any relevant safety/limitations documentation.
-3. Install or provide the complete skill folder using the instructions for your AI coding assistant.
-4. Ask the assistant to use the skill for a task appropriate to its purpose.
-5. Confirm the runtime's actual agent, tool, filesystem, and concurrency capabilities before relying on autonomous or parallel execution claims.
-
-For Codex-specific guidance, see the `docs/CODEX_ADAPTER.md` file inside the relevant MACA package. Platform support and skill discovery behavior can change; verify against the current host documentation.
-
-## Operating principles
-
-- Verify capabilities before claiming that agents were spawned or tasks ran in parallel.
-- Distinguish simulated specialist perspectives from genuinely independent agents.
-- Preserve human approval requirements, permissions, and safety boundaries.
-- Treat outputs, test results, research, and event records as evidence-bearing claims: do not fabricate them.
-- Use the smallest effective workforce; additional agents add coordination and context overhead.
-
-## Diagrams and documentation
-
-- [Architecture overview](docs/ARCHITECTURE.md)
-- [Skill comparison](docs/COMPARISON.md)
-- [Suggested combined workflow](docs/WORKFLOW.md)
+See each skill's own `README.md` and `SKILL.md` for its instructions and supporting files.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions should preserve each skill's scope and clearly document behavioral changes.
+Suggestions and improvements are welcome. Please preserve the purpose of each skill and document any changes to its behavior.
 
-## Licensing
+## License
 
-This repository contains packages with different licensing states. **There is no blanket repository-wide license.** The Courtroom Tribunal package includes an MIT license in its own directory. The two MACA packages did not include a license file in the supplied archives. See [LICENSES.md](LICENSES.md) before copying, modifying, or redistributing any package.
-
-## Disclaimer
-
-These files define agent operating instructions and workflows. They do not guarantee that a host AI platform supports autonomous agents, recursive delegation, independent execution, event hooks, or persistent logging. Actual behavior depends on the model, platform, tools, permissions, and runtime configuration.
+The repository does not have one shared license. Check [LICENSES.md](LICENSES.md) for the licensing status of each skill before reusing or redistributing its files.
